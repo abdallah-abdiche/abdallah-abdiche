@@ -1,25 +1,32 @@
-\<!-- ABDALLAH - ANIMATED CONTRIBUTION SQUARE PROFILE -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="abdallah-abdiche's GitHub profile" src="dark_mode.svg" />
+</picture>
 
-\<p align="center">
-&#x20; \<img src="profile/cards/header-dark.svg" width="100%" alt="Abdallah pixel art profile header" />
-\</p>
+<div align="center">
 
-\<picture>
-&#x20; \<source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
-&#x20; \<source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
-&#x20; \<img alt="About Abdallah" src="profile/cards/about-dark.svg" width="100%">
-\</picture>
+| Linux & Tools | Frontend | Backend | IDEs & Platforms | Database |language
+|---------------|----------|---------|------------------|----------|----------|
+| <img src="https://skillicons.dev/icons?i=linux,kali,git" height="40"/> | <img src="https://skillicons.dev/icons?i=html,css,js,react" height="40"/> | <img src="https://skillicons.dev/icons?i=php,laravel" height="40"/> | <img src="https://skillicons.dev/icons?i=vscode,idea,webstorm" height="40"/> | <img src="https://skillicons.dev/icons?i=mysql,mongodb" height="40"/>  |<img src="https://skillicons.dev/icons?i=c,java,python" height="40"/> | 
 
-\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">   \<source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">   \<img alt="Cybersecurity and development technology stack" src="profile/cards/stack-dark.svg" width="100%"> \</picture>
+</div>
 
-\<table> \<tr> \<td width="50%"> \<picture>   \<source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">   \<source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">   \<img alt="GitHub statistics" src="profile/cards/stats-dark.svg" width="100%"> \</picture> \</td> \<td width="50%"> \<picture>   \<source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">   \<source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">   \<img alt="Programming languages" src="profile/cards/languages-dark.svg" width="100%"> \</picture> \</td> \</tr> \</table>
 
-\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">   \<source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">   \<img alt="GitHub contribution streak" src="profile/cards/streak-dark.svg" width="100%"> \</picture>
 
-\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg">   \<source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg">   \<img alt="Featured projects" src="profile/cards/projects-dark.svg" width="100%"> \</picture>
+<img src="https://raw.githubusercontent.com/abdallah-abdiche/abdallah-abdiche/output/snake.svg" alt="Snake animation" />
 
-\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="profile/cards/links-dark.svg">   \<source media="(prefers-color-scheme: light)" srcset="profile/cards/links-light.svg">   \<img alt="Social links" src="profile/cards/links-dark.svg" width="100%"> \</picture>
+<br><br>
 
-\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">   \<source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg">   \<img alt="Terminal footer" src="profile/cards/footer-dark.svg" width="100%"> \</picture>
 
-\<!-- END PROFILE -->&#x20;
+<div align="center">
+  <a href="https://discord.com" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&style=for-the-badge" height="35" />
+  </a>
+  <a href="mailto:your-email@gmail.com">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="35" />
+  </a>
+    <a href="www.linkedin.com/in/abdallah-abdiche-b0686533b">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0A66C2&logoColor=white&style=for-the-badge" height="35" />
+  </a>
+ </div>
